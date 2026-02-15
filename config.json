@@ -1,0 +1,26 @@
+{
+    "sourceFolder": "C:/Users/Username/Downloads",
+    "rules": [
+        {
+            "folderName": "Some keyword",
+            "extensions": [".jpg", ".jpeg", ".png", ".gif"],
+            "contains": ["keyword"]
+        },
+        {
+            "folderName": "Images",
+            "extensions": [".jpg", ".jpeg", ".png", ".gif"],
+            "contains": []
+        },
+        {
+            "folderName": "Videos",
+            "extensions": [".mp4", ".webm"],
+            "contains": []
+        },
+        {
+            "folderName": "Music",
+            "extensions": [".wav", ".mp3"],
+            "contains": []
+        }
+    ],
+    "defaultFolder": "Others"
+}
